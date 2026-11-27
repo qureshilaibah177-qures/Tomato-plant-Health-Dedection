@@ -1,0 +1,17 @@
+{
+  "name": "tomato-plant-health-detection",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root scripts to run frontend and Keras backend from the main project folder",
+  "scripts": {
+    "install": "npm --prefix frontend install",
+    "install:frontend": "npm --prefix frontend install",
+    "install:backend": ".venv\\Scripts\\python.exe -m pip install -r backend/requirements.txt",
+    "dev": "node scripts/dev.mjs",
+    "frontend": "npm --prefix frontend run dev",
+    "backend": ".venv\\Scripts\\python.exe -m uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "lint": "npm --prefix frontend run lint"
+  }
+}
